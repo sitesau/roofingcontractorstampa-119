@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1174,
+  "structure": "umbrella",
+  "slug": "roofingcontractorstampa-119",
+  "project": "roof-repairs-tampa-council-and-approvals-40266c80a7faecc8145bb6",
+  "parent_t1_ref": "roofingcontractorstampa-159",
+  "node_role": "feeder",
+  "money_target": "roofingcontractorstampa.com",
+  "primary_kw": "roof repairs tampa council and approvals",
+  "intended_url": "https://sites-e470-2.web.app/roof-repairs-tampa-council-and-approvals-40266c80a7faecc8145bb6/",
+  "tier": "T2",
+  "writeback_nonce": "481ca393f48cdc20",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/roof-repairs-tampa-quotes-explained-a2ee44b759b586b2bbe3d4da3b1/",
+      "anchor": "Roof Repairs Tampa Quotes Explained: 2026 Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
